@@ -1,0 +1,12 @@
+[project]
+name = "mnist-backdoor-detection"
+version = "1.0.0"
+description = "Data poisoning (backdoor) attack, detection and remediation on MNIST with PyTorch and IBM ART"
+requires-python = ">=3.10"
+authors = [{ name = "Adam Ait Oufkir" }]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "-q"
+filterwarnings = ["ignore::DeprecationWarning", "ignore::UserWarning"]

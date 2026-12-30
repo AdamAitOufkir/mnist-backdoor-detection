@@ -1,0 +1,96 @@
+{
+  "method": "spectral_signature_std",
+  "status": "ok",
+  "error": null,
+  "params": {
+    "z_threshold": 3.5,
+    "standardize": true
+  },
+  "per_class": {
+    "0": {
+      "n": 5331,
+      "n_flagged": 13,
+      "flag_fraction": 0.0024385668730069407,
+      "top_singular_value_ratio": 1.0984005833131893
+    },
+    "1": {
+      "n": 6068,
+      "n_flagged": 106,
+      "flag_fraction": 0.01746868820039552,
+      "top_singular_value_ratio": 1.2360654277592285
+    },
+    "2": {
+      "n": 5362,
+      "n_flagged": 63,
+      "flag_fraction": 0.01174934725848564,
+      "top_singular_value_ratio": 1.0384902399639195
+    },
+    "3": {
+      "n": 5800,
+      "n_flagged": 178,
+      "flag_fraction": 0.030689655172413795,
+      "top_singular_value_ratio": 1.130034107152887
+    },
+    "4": {
+      "n": 5258,
+      "n_flagged": 29,
+      "flag_fraction": 0.005515405096995055,
+      "top_singular_value_ratio": 1.103801761827894
+    },
+    "5": {
+      "n": 4879,
+      "n_flagged": 24,
+      "flag_fraction": 0.0049190407870465256,
+      "top_singular_value_ratio": 1.121350647232521
+    },
+    "6": {
+      "n": 5326,
+      "n_flagged": 8,
+      "flag_fraction": 0.0015020653398422831,
+      "top_singular_value_ratio": 1.23951768769339
+    },
+    "7": {
+      "n": 5356,
+      "n_flagged": 49,
+      "flag_fraction": 0.009148618371919343,
+      "top_singular_value_ratio": 1.2157332798330067
+    },
+    "8": {
+      "n": 5266,
+      "n_flagged": 86,
+      "flag_fraction": 0.01633118116217243,
+      "top_singular_value_ratio": 1.0869689273313545
+    },
+    "9": {
+      "n": 5354,
+      "n_flagged": 35,
+      "flag_fraction": 0.00653716847217034,
+      "top_singular_value_ratio": 1.1865593099316203
+    }
+  },
+  "metrics": {
+    "status": "ok",
+    "tp": 113,
+    "fp": 478,
+    "tn": 53240,
+    "fn": 169,
+    "precision": 0.19120135363790186,
+    "recall": 0.40070921985815605,
+    "f1": 0.25887743413516606,
+    "false_positive_rate": 0.008898320860791542,
+    "n_flagged": 591,
+    "n_poisoned": 282,
+    "n_total": 54000,
+    "confusion_matrix": [
+      [
+        53240,
+        478
+      ],
+      [
+        169,
+        113
+      ]
+    ]
+  },
+  "art_report": null
+}

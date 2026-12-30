@@ -1,0 +1,26 @@
+{
+  "timestamp_utc": "2026-11-14T17:36:03+00:00",
+  "python": "3.12.3",
+  "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+  "machine": "x86_64",
+  "processor": "x86_64",
+  "cpu_count": 8,
+  "torch_num_threads": 4,
+  "cuda_available": false,
+  "cuda_device": null,
+  "device_used": "cpu",
+  "packages": {
+    "torch": "2.15.0",
+    "torchvision": "0.29.2",
+    "numpy": "2.5.4",
+    "scikit-learn": "1.9.1",
+    "scipy": "1.18.1",
+    "pandas": "3.1.1",
+    "matplotlib": "3.11.2",
+    "seaborn": "0.13.2",
+    "adversarial-robustness-toolbox": "1.20.1",
+    "PyYAML": "6.0.3",
+    "reportlab": "5.1.0",
+    "python-pptx": "1.0.2"
+  }
+}

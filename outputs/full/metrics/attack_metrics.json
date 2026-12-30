@@ -1,0 +1,15 @@
+{
+  "definition": "ASR = #(triggered source-class test images predicted as target) / #(source-class test images)",
+  "baseline": {
+    "clean_accuracy": 0.9913,
+    "asr": 0.0009727626459143969,
+    "n_asr_success": 1,
+    "n_asr_eligible": 1028
+  },
+  "poisoned": {
+    "clean_accuracy": 0.9905,
+    "asr": 1.0,
+    "n_asr_success": 1028,
+    "n_asr_eligible": 1028
+  }
+}

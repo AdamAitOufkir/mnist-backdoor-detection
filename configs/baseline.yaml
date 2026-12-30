@@ -1,0 +1,27 @@
+# Data preparation, CNN architecture and training hyper-parameters.
+# The SAME training configuration is used for the baseline, poisoned and repaired models.
+
+data:
+  dataset: MNIST
+  val_fraction: 0.10       # 60,000 official training images -> 54,000 train / 6,000 validation (stratified)
+  train_subset: null       # overridden per mode
+  val_subset: null
+  normalization:
+    mean: 0.1307           # standard MNIST pixel mean (on [0,1] scale)
+    std: 0.3081            # standard MNIST pixel std
+
+model:
+  name: MnistCNN
+  in_channels: 1
+  conv_channels: [32, 64]  # two 3x3 conv blocks, each followed by ReLU + 2x2 max-pooling
+  hidden_dim: 128          # last hidden layer = the representation analysed by the detectors
+  dropout: 0.25
+  num_classes: 10
+
+training:
+  epochs: 8                # overridden per mode
+  batch_size: 128
+  optimizer: adam
+  learning_rate: 0.001
+  weight_decay: 0.0
+  eval_batch_size: 1000

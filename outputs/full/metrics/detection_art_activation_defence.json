@@ -1,0 +1,231 @@
+{
+  "method": "art_activation_defence",
+  "status": "ok",
+  "error": null,
+  "params": {
+    "nb_clusters": 2,
+    "nb_dims": 10,
+    "reduce": "PCA",
+    "cluster_analysis": "relative-size",
+    "art_version": "1.20.1",
+    "art_layer_names": [
+      "head",
+      "features",
+      "hidden"
+    ],
+    "execution_path": "compatibility path: ART activations + ART clustering + ART assign_class (relative-size rule); ART report generation skipped",
+    "official_call_error": "ValueError: The truth value of an empty array is ambiguous. Use `array.size > 0` to check that an array is not empty."
+  },
+  "per_class": {
+    "0": {
+      "n": 5331,
+      "cluster_sizes": [
+        2607,
+        2724
+      ],
+      "n_flagged": 0
+    },
+    "1": {
+      "n": 6068,
+      "cluster_sizes": [
+        3635,
+        2433
+      ],
+      "n_flagged": 0
+    },
+    "2": {
+      "n": 5362,
+      "cluster_sizes": [
+        2494,
+        2868
+      ],
+      "n_flagged": 0
+    },
+    "3": {
+      "n": 5800,
+      "cluster_sizes": [
+        2644,
+        3156
+      ],
+      "n_flagged": 0
+    },
+    "4": {
+      "n": 5258,
+      "cluster_sizes": [
+        2744,
+        2514
+      ],
+      "n_flagged": 0
+    },
+    "5": {
+      "n": 4879,
+      "cluster_sizes": [
+        2641,
+        2238
+      ],
+      "n_flagged": 0
+    },
+    "6": {
+      "n": 5326,
+      "cluster_sizes": [
+        1864,
+        3462
+      ],
+      "n_flagged": 0
+    },
+    "7": {
+      "n": 5356,
+      "cluster_sizes": [
+        2849,
+        2507
+      ],
+      "n_flagged": 0
+    },
+    "8": {
+      "n": 5266,
+      "cluster_sizes": [
+        2622,
+        2644
+      ],
+      "n_flagged": 0
+    },
+    "9": {
+      "n": 5354,
+      "cluster_sizes": [
+        2512,
+        2842
+      ],
+      "n_flagged": 0
+    }
+  },
+  "metrics": {
+    "status": "ok",
+    "tp": 0,
+    "fp": 0,
+    "tn": 53718,
+    "fn": 282,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "false_positive_rate": 0.0,
+    "n_flagged": 0,
+    "n_poisoned": 282,
+    "n_total": 54000,
+    "confusion_matrix": [
+      [
+        53718,
+        0
+      ],
+      [
+        282,
+        0
+      ]
+    ]
+  },
+  "art_report": {
+    "cluster_analysis": "relative_size",
+    "size_threshold": 0.35,
+    "suspicious_clusters": 0,
+    "note": "built by compatibility path",
+    "Class_0": {
+      "cluster_0": {
+        "ptc_data_in_cluster": 0.49,
+        "suspicious_cluster": false
+      },
+      "cluster_1": {
+        "ptc_data_in_cluster": 0.51,
+        "suspicious_cluster": false
+      }
+    },
+    "Class_1": {
+      "cluster_0": {
+        "ptc_data_in_cluster": 0.6,
+        "suspicious_cluster": false
+      },
+      "cluster_1": {
+        "ptc_data_in_cluster": 0.4,
+        "suspicious_cluster": false
+      }
+    },
+    "Class_2": {
+      "cluster_0": {
+        "ptc_data_in_cluster": 0.47,
+        "suspicious_cluster": false
+      },
+      "cluster_1": {
+        "ptc_data_in_cluster": 0.53,
+        "suspicious_cluster": false
+      }
+    },
+    "Class_3": {
+      "cluster_0": {
+        "ptc_data_in_cluster": 0.46,
+        "suspicious_cluster": false
+      },
+      "cluster_1": {
+        "ptc_data_in_cluster": 0.54,
+        "suspicious_cluster": false
+      }
+    },
+    "Class_4": {
+      "cluster_0": {
+        "ptc_data_in_cluster": 0.52,
+        "suspicious_cluster": false
+      },
+      "cluster_1": {
+        "ptc_data_in_cluster": 0.48,
+        "suspicious_cluster": false
+      }
+    },
+    "Class_5": {
+      "cluster_0": {
+        "ptc_data_in_cluster": 0.54,
+        "suspicious_cluster": false
+      },
+      "cluster_1": {
+        "ptc_data_in_cluster": 0.46,
+        "suspicious_cluster": false
+      }
+    },
+    "Class_6": {
+      "cluster_0": {
+        "ptc_data_in_cluster": 0.35,
+        "suspicious_cluster": false
+      },
+      "cluster_1": {
+        "ptc_data_in_cluster": 0.65,
+        "suspicious_cluster": false
+      }
+    },
+    "Class_7": {
+      "cluster_0": {
+        "ptc_data_in_cluster": 0.53,
+        "suspicious_cluster": false
+      },
+      "cluster_1": {
+        "ptc_data_in_cluster": 0.47,
+        "suspicious_cluster": false
+      }
+    },
+    "Class_8": {
+      "cluster_0": {
+        "ptc_data_in_cluster": 0.5,
+        "suspicious_cluster": false
+      },
+      "cluster_1": {
+        "ptc_data_in_cluster": 0.5,
+        "suspicious_cluster": false
+      }
+    },
+    "Class_9": {
+      "cluster_0": {
+        "ptc_data_in_cluster": 0.47,
+        "suspicious_cluster": false
+      },
+      "cluster_1": {
+        "ptc_data_in_cluster": 0.53,
+        "suspicious_cluster": false
+      }
+    }
+  }
+}

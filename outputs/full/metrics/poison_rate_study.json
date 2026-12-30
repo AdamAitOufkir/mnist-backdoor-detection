@@ -1,0 +1,26 @@
+[
+  {
+    "poison_rate": 0.05,
+    "n_poisoned": 282,
+    "poisoned_clean_accuracy": 0.9905,
+    "poisoned_asr": 1.0,
+    "repaired_clean_accuracy": 0.9902,
+    "repaired_asr": 0.0,
+    "detection_precision": 0.8650306748466258,
+    "detection_recall": 1.0,
+    "detection_f1": 0.9276315789473685,
+    "n_removed": 326
+  },
+  {
+    "poison_rate": 0.1,
+    "n_poisoned": 564,
+    "poisoned_clean_accuracy": 0.9921,
+    "poisoned_asr": 1.0,
+    "repaired_clean_accuracy": 0.9868,
+    "repaired_asr": 0.0009727626459143969,
+    "detection_precision": 0.23969400764980875,
+    "detection_recall": 1.0,
+    "detection_f1": 0.38669866300994166,
+    "n_removed": 2353
+  }
+]

@@ -1,0 +1,199 @@
+{
+  "method": "activation_clustering",
+  "poison_rate": 0.1,
+  "metrics": {
+    "tp": 564,
+    "fp": 1789,
+    "tn": 51647,
+    "fn": 0,
+    "precision": 0.23969400764980875,
+    "recall": 1.0,
+    "f1": 0.38669866300994166,
+    "false_positive_rate": 0.03347930234298974,
+    "n_flagged": 2353,
+    "n_poisoned": 564,
+    "n_total": 54000,
+    "confusion_matrix": [
+      [
+        51647,
+        1789
+      ],
+      [
+        0,
+        564
+      ]
+    ]
+  },
+  "per_class": {
+    "0": {
+      "n": 5331,
+      "cluster_sizes": [
+        1984,
+        3347
+      ],
+      "small_fraction": 0.37216282123429,
+      "silhouette": 0.20989611744880676,
+      "silhouette_robust_z": 3.822179008575212,
+      "suspicious": false,
+      "n_flagged": 0,
+      "pca_explained_variance": [
+        0.1254749745130539,
+        0.07786942273378372,
+        0.061440832912921906
+      ]
+    },
+    "1": {
+      "n": 6068,
+      "cluster_sizes": [
+        3449,
+        2619
+      ],
+      "small_fraction": 0.43160843770599866,
+      "silhouette": 0.22261382639408112,
+      "silhouette_robust_z": 4.785383670477515,
+      "suspicious": false,
+      "n_flagged": 0,
+      "pca_explained_variance": [
+        0.1370341181755066,
+        0.09776762127876282,
+        0.07082758843898773
+      ]
+    },
+    "2": {
+      "n": 5362,
+      "cluster_sizes": [
+        2052,
+        3310
+      ],
+      "small_fraction": 0.38269302499067515,
+      "silhouette": 0.1527795046567917,
+      "silhouette_robust_z": -0.5036777907958795,
+      "suspicious": false,
+      "n_flagged": 0,
+      "pca_explained_variance": [
+        0.08618892729282379,
+        0.07477136701345444,
+        0.060613490641117096
+      ]
+    },
+    "3": {
+      "n": 6082,
+      "cluster_sizes": [
+        565,
+        5517
+      ],
+      "small_fraction": 0.09289707333114107,
+      "silhouette": 0.3786312937736511,
+      "silhouette_robust_z": 16.601722019220123,
+      "suspicious": true,
+      "n_flagged": 565,
+      "pca_explained_variance": [
+        0.09316998720169067,
+        0.07602240145206451,
+        0.06180886551737785
+      ]
+    },
+    "4": {
+      "n": 5258,
+      "cluster_sizes": [
+        2536,
+        2722
+      ],
+      "small_fraction": 0.48231266641308485,
+      "silhouette": 0.14972729980945587,
+      "silhouette_robust_z": -0.7348434787893188,
+      "suspicious": false,
+      "n_flagged": 0,
+      "pca_explained_variance": [
+        0.10044173896312714,
+        0.09167294949293137,
+        0.06435155868530273
+      ]
+    },
+    "5": {
+      "n": 4879,
+      "cluster_sizes": [
+        2054,
+        2825
+      ],
+      "small_fraction": 0.4209879073580652,
+      "silhouette": 0.16577599942684174,
+      "silhouette_robust_z": 0.48064135070740566,
+      "suspicious": false,
+      "n_flagged": 0,
+      "pca_explained_variance": [
+        0.09911033511161804,
+        0.08611666411161423,
+        0.06973157078027725
+      ]
+    },
+    "6": {
+      "n": 5326,
+      "cluster_sizes": [
+        1788,
+        3538
+      ],
+      "small_fraction": 0.33571160345475026,
+      "silhouette": 0.26159951090812683,
+      "silhouette_robust_z": 7.7380533087722725,
+      "suspicious": true,
+      "n_flagged": 1788,
+      "pca_explained_variance": [
+        0.1659090220928192,
+        0.06379777193069458,
+        0.05954129993915558
+      ]
+    },
+    "7": {
+      "n": 5074,
+      "cluster_sizes": [
+        2401,
+        2673
+      ],
+      "small_fraction": 0.4731966890027592,
+      "silhouette": 0.15180042386054993,
+      "silhouette_robust_z": -0.5778307055525504,
+      "suspicious": false,
+      "n_flagged": 0,
+      "pca_explained_variance": [
+        0.09995707869529724,
+        0.07585230469703674,
+        0.05945823714137077
+      ]
+    },
+    "8": {
+      "n": 5266,
+      "cluster_sizes": [
+        3052,
+        2214
+      ],
+      "small_fraction": 0.42043296619825293,
+      "silhouette": 0.15132103860378265,
+      "silhouette_robust_z": -0.6141380401638717,
+      "suspicious": false,
+      "n_flagged": 0,
+      "pca_explained_variance": [
+        0.09644582122564316,
+        0.0692964568734169,
+        0.05772107467055321
+      ]
+    },
+    "9": {
+      "n": 5354,
+      "cluster_sizes": [
+        2267,
+        3087
+      ],
+      "small_fraction": 0.423421740754576,
+      "silhouette": 0.1530836671590805,
+      "silhouette_robust_z": -0.48064135070740566,
+      "suspicious": false,
+      "n_flagged": 0,
+      "pca_explained_variance": [
+        0.09575973451137543,
+        0.06725163012742996,
+        0.062208570539951324
+      ]
+    }
+  }
+}

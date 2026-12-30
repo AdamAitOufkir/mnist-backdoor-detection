@@ -1,0 +1,30 @@
+# Poisoned-sample detection. Thresholds are fixed a priori (literature defaults);
+# ground-truth poison labels are NEVER used by any detector, only for post-hoc metrics.
+
+detection:
+  primary_method: activation_clustering
+  label_source: given          # analyse samples grouped by their (possibly poisoned) training label
+
+  activation_clustering:       # our own implementation (Chen et al., 2018)
+    nb_clusters: 2
+    nb_dims: 10                # PCA dimensions per class
+    standardize: true
+    size_threshold: 0.35       # the smaller cluster must contain < 35% of the class
+    silhouette_z_threshold: 3.0  # class silhouette must be a robust outlier among the 10 classes
+    silhouette_sample: 4000    # max points used to compute a silhouette score
+    kmeans_n_init: 10
+
+  art_activation_defence:      # IBM ART ActivationDefence (run if compatible)
+    enabled: true
+    nb_clusters: 2
+    nb_dims: 10
+    reduce: PCA
+    cluster_analysis: relative-size  # ART flags clusters smaller than 35% of their class
+
+  spectral_signature:          # complementary statistical method (Tran et al., 2018), original formulation
+    z_threshold: 3.5           # robust (median/MAD) z-score on the top-singular-vector projection
+    standardize: false         # centred raw activations
+
+  spectral_signature_std:      # variant added after the raw version found nothing;
+    z_threshold: 3.5           # same threshold, same preprocessing as activation_clustering
+    standardize: true

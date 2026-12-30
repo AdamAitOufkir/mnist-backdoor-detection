@@ -1,0 +1,587 @@
+{
+  "mode": "full",
+  "result_type": "FULL EXPERIMENT RESULTS",
+  "attack": {
+    "source_class": 7,
+    "target_class": 3,
+    "poison_rate": 0.05,
+    "n_poisoned": 282,
+    "denominator_source_class_train": 5638,
+    "trigger": {
+      "size": 3,
+      "corner": "bottom_right",
+      "margin": 1,
+      "value": 1.0
+    }
+  },
+  "data": {
+    "n_train": 54000,
+    "n_val": 6000,
+    "n_test": 10000
+  },
+  "models": {
+    "baseline": {
+      "clean_accuracy": 0.9913,
+      "asr": 0.0009727626459143969,
+      "n_asr_success": 1,
+      "n_asr_eligible": 1028,
+      "clean_source_to_target_rate": 0.0009727626459143969,
+      "n_train": 54000
+    },
+    "poisoned": {
+      "clean_accuracy": 0.9905,
+      "asr": 1.0,
+      "n_asr_success": 1028,
+      "n_asr_eligible": 1028,
+      "clean_source_to_target_rate": 0.0009727626459143969,
+      "n_train": 54000
+    },
+    "repaired": {
+      "clean_accuracy": 0.9902,
+      "asr": 0.0,
+      "n_asr_success": 0,
+      "n_asr_eligible": 1028,
+      "clean_source_to_target_rate": 0.0,
+      "n_train": 53674
+    },
+    "repaired_spectral_signature": {
+      "clean_accuracy": 0.991,
+      "asr": 1.0,
+      "n_asr_success": 1028,
+      "n_asr_eligible": 1028,
+      "clean_source_to_target_rate": 0.0009727626459143969,
+      "n_train": 53936
+    },
+    "repaired_spectral_signature_std": {
+      "clean_accuracy": 0.9892,
+      "asr": 0.9961089494163424,
+      "n_asr_success": 1024,
+      "n_asr_eligible": 1028,
+      "clean_source_to_target_rate": 0.0009727626459143969,
+      "n_train": 53409
+    },
+    "repaired_art_activation_defence": {
+      "clean_accuracy": 0.9905,
+      "asr": 1.0,
+      "n_asr_success": 1028,
+      "n_asr_eligible": 1028,
+      "clean_source_to_target_rate": 0.0009727626459143969,
+      "n_train": 54000
+    },
+    "oracle_clean": {
+      "clean_accuracy": 0.9918,
+      "asr": 0.0009727626459143969,
+      "n_asr_success": 1,
+      "n_asr_eligible": 1028,
+      "clean_source_to_target_rate": 0.0009727626459143969,
+      "n_train": 53718
+    },
+    "poisoned_rate10": {
+      "clean_accuracy": 0.9921,
+      "asr": 1.0,
+      "n_asr_success": 1028,
+      "n_asr_eligible": 1028,
+      "clean_source_to_target_rate": 0.0,
+      "n_train": 54000
+    },
+    "repaired_rate10": {
+      "clean_accuracy": 0.9868,
+      "asr": 0.0009727626459143969,
+      "n_asr_success": 1,
+      "n_asr_eligible": 1028,
+      "clean_source_to_target_rate": 0.0019455252918287938,
+      "n_train": 51647
+    }
+  },
+  "detection": {
+    "activation_clustering": {
+      "status": "ok",
+      "tp": 282,
+      "fp": 44,
+      "tn": 53674,
+      "fn": 0,
+      "precision": 0.8650306748466258,
+      "recall": 1.0,
+      "f1": 0.9276315789473685,
+      "false_positive_rate": 0.0008190922968092631,
+      "n_flagged": 326,
+      "n_poisoned": 282,
+      "n_total": 54000,
+      "confusion_matrix": [
+        [
+          53674,
+          44
+        ],
+        [
+          0,
+          282
+        ]
+      ]
+    },
+    "spectral_signature": {
+      "status": "ok",
+      "tp": 0,
+      "fp": 64,
+      "tn": 53654,
+      "fn": 282,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "false_positive_rate": 0.0011914069771771102,
+      "n_flagged": 64,
+      "n_poisoned": 282,
+      "n_total": 54000,
+      "confusion_matrix": [
+        [
+          53654,
+          64
+        ],
+        [
+          282,
+          0
+        ]
+      ]
+    },
+    "spectral_signature_std": {
+      "status": "ok",
+      "tp": 113,
+      "fp": 478,
+      "tn": 53240,
+      "fn": 169,
+      "precision": 0.19120135363790186,
+      "recall": 0.40070921985815605,
+      "f1": 0.25887743413516606,
+      "false_positive_rate": 0.008898320860791542,
+      "n_flagged": 591,
+      "n_poisoned": 282,
+      "n_total": 54000,
+      "confusion_matrix": [
+        [
+          53240,
+          478
+        ],
+        [
+          169,
+          113
+        ]
+      ]
+    },
+    "art_activation_defence": {
+      "status": "ok",
+      "tp": 0,
+      "fp": 0,
+      "tn": 53718,
+      "fn": 282,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "false_positive_rate": 0.0,
+      "n_flagged": 0,
+      "n_poisoned": 282,
+      "n_total": 54000,
+      "confusion_matrix": [
+        [
+          53718,
+          0
+        ],
+        [
+          282,
+          0
+        ]
+      ]
+    },
+    "art_activation_defence_silhouette": {
+      "status": "ok",
+      "tp": 0,
+      "fp": 0,
+      "tn": 53718,
+      "fn": 282,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "false_positive_rate": 0.0,
+      "n_flagged": 0,
+      "n_poisoned": 282,
+      "n_total": 54000,
+      "confusion_matrix": [
+        [
+          53718,
+          0
+        ],
+        [
+          282,
+          0
+        ]
+      ]
+    }
+  },
+  "primary_detection_method": "activation_clustering",
+  "remediation": {
+    "activation_clustering": {
+      "method": "activation_clustering",
+      "model": "repaired",
+      "n_removed": 326,
+      "n_after": 53674,
+      "clean_accuracy": 0.9902,
+      "asr": 0.0,
+      "removal": {
+        "n_removed": 326,
+        "removed_per_given_label": [
+          0,
+          0,
+          0,
+          326,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "removed_per_original_label": [
+          0,
+          0,
+          0,
+          44,
+          0,
+          0,
+          0,
+          282,
+          0,
+          0
+        ],
+        "n_poisoned_removed": 282,
+        "n_legitimate_removed": 44,
+        "n_poisoned_remaining": 0,
+        "fraction_of_poison_removed": 1.0,
+        "legitimate_removed_per_class": [
+          0,
+          0,
+          0,
+          44,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "fraction_of_legitimate_data_removed": 0.0008190922968092631,
+        "fraction_legit_removed_per_class": [
+          0.0,
+          0.0,
+          0.0,
+          0.007973903588256614,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "spectral_signature": {
+      "method": "spectral_signature",
+      "model": "repaired_spectral_signature",
+      "n_removed": 64,
+      "n_after": 53936,
+      "clean_accuracy": 0.991,
+      "asr": 1.0,
+      "removal": {
+        "n_removed": 64,
+        "removed_per_given_label": [
+          0,
+          16,
+          0,
+          7,
+          2,
+          2,
+          21,
+          11,
+          0,
+          5
+        ],
+        "removed_per_original_label": [
+          0,
+          16,
+          0,
+          7,
+          2,
+          2,
+          21,
+          11,
+          0,
+          5
+        ],
+        "n_poisoned_removed": 0,
+        "n_legitimate_removed": 64,
+        "n_poisoned_remaining": 282,
+        "fraction_of_poison_removed": 0.0,
+        "legitimate_removed_per_class": [
+          0,
+          16,
+          0,
+          7,
+          2,
+          2,
+          21,
+          11,
+          0,
+          5
+        ],
+        "fraction_of_legitimate_data_removed": 0.0011914069771771102,
+        "fraction_legit_removed_per_class": [
+          0.0,
+          0.0026367831245880024,
+          0.0,
+          0.0012685755708590069,
+          0.0003803727653100038,
+          0.0004099200655872105,
+          0.003942921517085993,
+          0.0020537714712471995,
+          0.0,
+          0.0009338812103100486
+        ]
+      }
+    },
+    "spectral_signature_std": {
+      "method": "spectral_signature_std",
+      "model": "repaired_spectral_signature_std",
+      "n_removed": 591,
+      "n_after": 53409,
+      "clean_accuracy": 0.9892,
+      "asr": 0.9961089494163424,
+      "removal": {
+        "n_removed": 591,
+        "removed_per_given_label": [
+          13,
+          106,
+          63,
+          178,
+          29,
+          24,
+          8,
+          49,
+          86,
+          35
+        ],
+        "removed_per_original_label": [
+          13,
+          106,
+          63,
+          65,
+          29,
+          24,
+          8,
+          162,
+          86,
+          35
+        ],
+        "n_poisoned_removed": 113,
+        "n_legitimate_removed": 478,
+        "n_poisoned_remaining": 169,
+        "fraction_of_poison_removed": 0.40070921985815605,
+        "legitimate_removed_per_class": [
+          13,
+          106,
+          63,
+          65,
+          29,
+          24,
+          8,
+          49,
+          86,
+          35
+        ],
+        "fraction_of_legitimate_data_removed": 0.008898320860791542,
+        "fraction_legit_removed_per_class": [
+          0.0024385668730069407,
+          0.01746868820039552,
+          0.01174934725848564,
+          0.011779630300833635,
+          0.005515405096995055,
+          0.0049190407870465256,
+          0.0015020653398422831,
+          0.009148618371919343,
+          0.01633118116217243,
+          0.00653716847217034
+        ]
+      }
+    },
+    "art_activation_defence": {
+      "method": "art_activation_defence",
+      "model": "repaired_art_activation_defence",
+      "n_removed": 0,
+      "n_after": 54000,
+      "clean_accuracy": 0.9905,
+      "asr": 1.0,
+      "removal": {
+        "n_removed": 0,
+        "removed_per_given_label": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "removed_per_original_label": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n_poisoned_removed": 0,
+        "n_legitimate_removed": 0,
+        "n_poisoned_remaining": 282,
+        "fraction_of_poison_removed": 0.0,
+        "legitimate_removed_per_class": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "fraction_of_legitimate_data_removed": 0.0,
+        "fraction_legit_removed_per_class": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "oracle": {
+      "method": "oracle (ground truth - upper bound only)",
+      "model": "oracle_clean",
+      "n_removed": 282,
+      "n_after": 53718,
+      "clean_accuracy": 0.9918,
+      "asr": 0.0009727626459143969,
+      "removal": {
+        "n_removed": 282,
+        "removed_per_given_label": [
+          0,
+          0,
+          0,
+          282,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "removed_per_original_label": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          282,
+          0,
+          0
+        ],
+        "n_poisoned_removed": 282,
+        "n_legitimate_removed": 0,
+        "n_poisoned_remaining": 0,
+        "fraction_of_poison_removed": 1.0,
+        "legitimate_removed_per_class": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "fraction_of_legitimate_data_removed": 0.0,
+        "fraction_legit_removed_per_class": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    }
+  },
+  "poison_rate_study": [
+    {
+      "poison_rate": 0.05,
+      "n_poisoned": 282,
+      "poisoned_clean_accuracy": 0.9905,
+      "poisoned_asr": 1.0,
+      "repaired_clean_accuracy": 0.9902,
+      "repaired_asr": 0.0,
+      "detection_precision": 0.8650306748466258,
+      "detection_recall": 1.0,
+      "detection_f1": 0.9276315789473685,
+      "n_removed": 326
+    },
+    {
+      "poison_rate": 0.1,
+      "n_poisoned": 564,
+      "poisoned_clean_accuracy": 0.9921,
+      "poisoned_asr": 1.0,
+      "repaired_clean_accuracy": 0.9868,
+      "repaired_asr": 0.0009727626459143969,
+      "detection_precision": 0.23969400764980875,
+      "detection_recall": 1.0,
+      "detection_f1": 0.38669866300994166,
+      "n_removed": 2353
+    }
+  ],
+  "deltas": {
+    "accuracy_change_due_to_poisoning": -0.0007999999999999119,
+    "asr_change_due_to_poisoning": 0.9990272373540856,
+    "accuracy_change_after_remediation": -0.000300000000000078,
+    "asr_change_after_remediation": -1.0,
+    "accuracy_repaired_vs_baseline": -0.0010999999999999899
+  },
+  "n_removed_primary": 326,
+  "cache_events": {
+    "baseline": "reused",
+    "poisoned": "reused",
+    "repaired": "reused",
+    "repaired_spectral_signature": "reused",
+    "repaired_spectral_signature_std": "reused",
+    "repaired_art_activation_defence": "reused",
+    "oracle_clean": "reused",
+    "poisoned_rate10": "reused",
+    "repaired_rate10": "reused"
+  },
+  "runtime_seconds": 78.52371311187744
+}

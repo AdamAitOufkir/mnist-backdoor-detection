@@ -1,0 +1,66 @@
+{
+  "dataset": "MNIST",
+  "image_shape": [
+    1,
+    28,
+    28
+  ],
+  "num_classes": 10,
+  "pixel_range_before_normalization": [
+    0.0,
+    1.0
+  ],
+  "normalization": {
+    "mean": 0.1307,
+    "std": 0.3081
+  },
+  "official_train_size": 60000,
+  "official_test_size": 10000,
+  "n_train": 54000,
+  "n_val": 6000,
+  "n_test": 10000,
+  "val_fraction": 0.1,
+  "train_subset": null,
+  "val_subset": null,
+  "split_seed": 42,
+  "class_counts": {
+    "train": [
+      5331,
+      6068,
+      5362,
+      5518,
+      5258,
+      4879,
+      5326,
+      5638,
+      5266,
+      5354
+    ],
+    "val": [
+      592,
+      674,
+      596,
+      613,
+      584,
+      542,
+      592,
+      627,
+      585,
+      595
+    ],
+    "test": [
+      980,
+      1135,
+      1032,
+      1010,
+      982,
+      892,
+      958,
+      1028,
+      974,
+      1009
+    ]
+  },
+  "train_fingerprint": "9275d837ff99513a",
+  "test_fingerprint": "f13791f8eb7cc4ab"
+}

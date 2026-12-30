@@ -1,0 +1,122 @@
+{
+  "activation_clustering": {
+    "status": "ok",
+    "tp": 282,
+    "fp": 44,
+    "tn": 53674,
+    "fn": 0,
+    "precision": 0.8650306748466258,
+    "recall": 1.0,
+    "f1": 0.9276315789473685,
+    "false_positive_rate": 0.0008190922968092631,
+    "n_flagged": 326,
+    "n_poisoned": 282,
+    "n_total": 54000,
+    "confusion_matrix": [
+      [
+        53674,
+        44
+      ],
+      [
+        0,
+        282
+      ]
+    ]
+  },
+  "spectral_signature": {
+    "status": "ok",
+    "tp": 0,
+    "fp": 64,
+    "tn": 53654,
+    "fn": 282,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "false_positive_rate": 0.0011914069771771102,
+    "n_flagged": 64,
+    "n_poisoned": 282,
+    "n_total": 54000,
+    "confusion_matrix": [
+      [
+        53654,
+        64
+      ],
+      [
+        282,
+        0
+      ]
+    ]
+  },
+  "spectral_signature_std": {
+    "status": "ok",
+    "tp": 113,
+    "fp": 478,
+    "tn": 53240,
+    "fn": 169,
+    "precision": 0.19120135363790186,
+    "recall": 0.40070921985815605,
+    "f1": 0.25887743413516606,
+    "false_positive_rate": 0.008898320860791542,
+    "n_flagged": 591,
+    "n_poisoned": 282,
+    "n_total": 54000,
+    "confusion_matrix": [
+      [
+        53240,
+        478
+      ],
+      [
+        169,
+        113
+      ]
+    ]
+  },
+  "art_activation_defence": {
+    "status": "ok",
+    "tp": 0,
+    "fp": 0,
+    "tn": 53718,
+    "fn": 282,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "false_positive_rate": 0.0,
+    "n_flagged": 0,
+    "n_poisoned": 282,
+    "n_total": 54000,
+    "confusion_matrix": [
+      [
+        53718,
+        0
+      ],
+      [
+        282,
+        0
+      ]
+    ]
+  },
+  "art_activation_defence_silhouette": {
+    "status": "ok",
+    "tp": 0,
+    "fp": 0,
+    "tn": 53718,
+    "fn": 282,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "false_positive_rate": 0.0,
+    "n_flagged": 0,
+    "n_poisoned": 282,
+    "n_total": 54000,
+    "confusion_matrix": [
+      [
+        53718,
+        0
+      ],
+      [
+        282,
+        0
+      ]
+    ]
+  }
+}

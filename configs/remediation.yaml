@@ -1,0 +1,7 @@
+# Remediation: remove detector-flagged samples and retrain a NEW model from scratch.
+
+remediation:
+  strategy: remove                     # suspicious samples are removed (quarantined) from the training set
+  detection_method: activation_clustering   # detector whose output builds the main "repaired" model
+  extra_methods: [spectral_signature, spectral_signature_std, art_activation_defence]  # optional extra repaired models
+  oracle_upper_bound: true             # extra, clearly labelled experiment that removes the TRUE poison set

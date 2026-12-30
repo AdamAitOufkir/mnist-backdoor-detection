@@ -1,0 +1,19 @@
+{
+  "source_class": 7,
+  "target_class": 3,
+  "poison_rate": 0.05,
+  "rate_convention": "fraction of TRAINING samples of the source class",
+  "numerator_poisoned": 282,
+  "denominator_source_class_train": 5638,
+  "effective_rate_of_source_class": 0.050017736786094356,
+  "fraction_of_whole_training_set": 0.005222222222222222,
+  "n_train_total": 54000,
+  "selection_seed": 43,
+  "trigger": {
+    "size": 3,
+    "corner": "bottom_right",
+    "margin": 1,
+    "value": 1.0
+  },
+  "poison_indices_fingerprint": "ff6f3ebbea3db53e"
+}

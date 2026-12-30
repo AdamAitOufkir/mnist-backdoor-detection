@@ -1,0 +1,19 @@
+# Targeted dirty-label backdoor attack.
+
+attack:
+  type: dirty_label_backdoor
+  source_class: 7
+  target_class: 3
+  poison_rate: 0.05                        # fraction of SOURCE-CLASS training images that are poisoned
+  rate_denominator: source_class_training  # convention: denominator = number of training images of class 7
+  selection_seed_offset: 1                 # selection RNG seed = experiment.seed + offset
+  trigger:
+    shape: square
+    size: 3          # 3x3 pixels
+    corner: bottom_right   # top_left | top_right | bottom_left | bottom_right
+    margin: 1        # distance (pixels) from the image border
+    value: 1.0       # pixel intensity on the [0,1] scale (pure white), applied BEFORE normalisation
+
+poison_rate_study:
+  enabled: true
+  rates: [0.10]      # additional rates besides the primary attack.poison_rate

@@ -1,0 +1,90 @@
+data:
+  dataset: MNIST
+  val_fraction: 0.1
+  train_subset: null
+  val_subset: null
+  normalization:
+    mean: 0.1307
+    std: 0.3081
+model:
+  name: MnistCNN
+  in_channels: 1
+  conv_channels:
+  - 32
+  - 64
+  hidden_dim: 128
+  dropout: 0.25
+  num_classes: 10
+training:
+  epochs: 8
+  batch_size: 128
+  optimizer: adam
+  learning_rate: 0.001
+  weight_decay: 0.0
+  eval_batch_size: 1000
+attack:
+  type: dirty_label_backdoor
+  source_class: 7
+  target_class: 3
+  poison_rate: 0.05
+  rate_denominator: source_class_training
+  selection_seed_offset: 1
+  trigger:
+    shape: square
+    size: 3
+    corner: bottom_right
+    margin: 1
+    value: 1.0
+poison_rate_study:
+  enabled: true
+  rates:
+  - 0.1
+detection:
+  primary_method: activation_clustering
+  label_source: given
+  activation_clustering:
+    nb_clusters: 2
+    nb_dims: 10
+    standardize: true
+    size_threshold: 0.35
+    silhouette_z_threshold: 3.0
+    silhouette_sample: 4000
+    kmeans_n_init: 10
+  art_activation_defence:
+    enabled: true
+    nb_clusters: 2
+    nb_dims: 10
+    reduce: PCA
+    cluster_analysis: relative-size
+  spectral_signature:
+    z_threshold: 3.5
+    standardize: false
+  spectral_signature_std:
+    z_threshold: 3.5
+    standardize: true
+remediation:
+  strategy: remove
+  detection_method: activation_clustering
+  extra_methods:
+  - spectral_signature
+  - spectral_signature_std
+  - art_activation_defence
+  oracle_upper_bound: true
+experiment:
+  name: mnist_backdoor_7_to_3
+  seed: 42
+  device: auto
+  num_threads: null
+  data_root: data
+  allow_download: true
+  output_root: outputs
+mode: full
+paths:
+  project_root: .
+  data_root: data
+  output_root: outputs
+  run_dir: outputs/full
+  models: outputs/full/models
+  figures: outputs/full/figures
+  metrics: outputs/full/metrics
+  logs: outputs/full/logs

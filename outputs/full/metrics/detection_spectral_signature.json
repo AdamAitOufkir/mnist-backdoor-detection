@@ -1,0 +1,96 @@
+{
+  "method": "spectral_signature",
+  "status": "ok",
+  "error": null,
+  "params": {
+    "z_threshold": 3.5,
+    "standardize": false
+  },
+  "per_class": {
+    "0": {
+      "n": 5331,
+      "n_flagged": 0,
+      "flag_fraction": 0.0,
+      "top_singular_value_ratio": 1.1635826179859208
+    },
+    "1": {
+      "n": 6068,
+      "n_flagged": 16,
+      "flag_fraction": 0.0026367831245880024,
+      "top_singular_value_ratio": 1.4470299610476094
+    },
+    "2": {
+      "n": 5362,
+      "n_flagged": 0,
+      "flag_fraction": 0.0,
+      "top_singular_value_ratio": 1.0242622244978217
+    },
+    "3": {
+      "n": 5800,
+      "n_flagged": 7,
+      "flag_fraction": 0.001206896551724138,
+      "top_singular_value_ratio": 1.1002345183513647
+    },
+    "4": {
+      "n": 5258,
+      "n_flagged": 2,
+      "flag_fraction": 0.0003803727653100038,
+      "top_singular_value_ratio": 1.0571170249288724
+    },
+    "5": {
+      "n": 4879,
+      "n_flagged": 2,
+      "flag_fraction": 0.0004099200655872105,
+      "top_singular_value_ratio": 1.2058808425908372
+    },
+    "6": {
+      "n": 5326,
+      "n_flagged": 21,
+      "flag_fraction": 0.003942921517085993,
+      "top_singular_value_ratio": 1.6515657786910949
+    },
+    "7": {
+      "n": 5356,
+      "n_flagged": 11,
+      "flag_fraction": 0.0020537714712471995,
+      "top_singular_value_ratio": 1.2391650302164825
+    },
+    "8": {
+      "n": 5266,
+      "n_flagged": 0,
+      "flag_fraction": 0.0,
+      "top_singular_value_ratio": 1.2725441049057802
+    },
+    "9": {
+      "n": 5354,
+      "n_flagged": 5,
+      "flag_fraction": 0.0009338812103100486,
+      "top_singular_value_ratio": 1.3480770751615962
+    }
+  },
+  "metrics": {
+    "status": "ok",
+    "tp": 0,
+    "fp": 64,
+    "tn": 53654,
+    "fn": 282,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "false_positive_rate": 0.0011914069771771102,
+    "n_flagged": 64,
+    "n_poisoned": 282,
+    "n_total": 54000,
+    "confusion_matrix": [
+      [
+        53654,
+        64
+      ],
+      [
+        282,
+        0
+      ]
+    ]
+  },
+  "art_report": null
+}

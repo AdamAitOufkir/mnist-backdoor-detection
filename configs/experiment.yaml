@@ -1,0 +1,39 @@
+# Global experiment settings and per-mode overrides.
+# Every value here can be overridden from the CLI (see `python scripts/run_pipeline.py --help`).
+
+experiment:
+  name: mnist_backdoor_7_to_3
+  seed: 42                 # seeds Python, NumPy and PyTorch + every data selection
+  device: auto             # auto | cpu | cuda
+  num_threads: null        # null = PyTorch default; integer to pin CPU threads
+  data_root: data          # relative to the project root; MNIST is read from data/MNIST/raw
+  allow_download: true     # download MNIST via torchvision only if the raw files are missing
+  output_root: outputs     # results go to outputs/<mode>/...
+
+# Mode-specific overrides, deep-merged on top of the other config files.
+modes:
+  quick:
+    # QUICK / DEVELOPMENT smoke run: reduced data, short training. NOT final research results.
+    data:
+      train_subset: 12000  # stratified subset of the training partition
+      val_subset: 2000     # stratified subset of the validation partition
+    training:
+      epochs: 2
+    poison_rate_study:
+      enabled: true
+      rates: [0.10]
+    remediation:
+      extra_methods: [spectral_signature, spectral_signature_std]
+      oracle_upper_bound: true
+  full:
+    data:
+      train_subset: null   # use the complete 54,000-image training partition
+      val_subset: null     # use the complete 6,000-image validation partition
+    training:
+      epochs: 8
+    poison_rate_study:
+      enabled: true
+      rates: [0.10]
+    remediation:
+      extra_methods: [spectral_signature, spectral_signature_std, art_activation_defence]
+      oracle_upper_bound: true
